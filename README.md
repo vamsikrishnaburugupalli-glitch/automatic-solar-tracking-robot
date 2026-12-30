@@ -6,13 +6,13 @@ The project explores automated solar panel positioning using light-sensing mecha
 
 The prototype also incorporates a motor-driven robotic platform.
 
-Objectives:
+# 1.Objectives:
 - Explore automatic solar tracking using light sensors.
 - Implement sensor-based control using an Arduino.
 - Control solar panel orientation through servo motors.
 - Integrate DC motors for robotic mobility.
 - Understand embedded systems and hardware integration.
-- Hardware Components
+# 2.Hardware Components
 - Arduino Uno
 - Mini solar panel
 - Light sensors
@@ -21,20 +21,20 @@ Objectives:
 - Motor driver
 - Robot chassis
 - Power supply and connecting wires
-- System Working Principle
+# 3.System Working Principle
 - Light sensors detect the intensity of incoming light from different directions.
 - The sensor readings are used by the control system to determine the direction of stronger illumination.
 - The Arduino processes the sensor information.
 - The servo motor adjusts the solar panel orientation.
 - The robotic platform uses DC motors and a motor driver for movement.
-- Technologies and Concepts
+# 4.Technologies and Concepts
 - Arduino programming
 - Embedded systems
 - Sensor integration
 - Servo motor control
 - DC motor interfacing
 - Robotics and automation
-- Project Status
+# 5.Project Status
 - Completed team project. The prototype was successfully developed and tested.
 
 Original source code and hardware are not currently available in this repository.
